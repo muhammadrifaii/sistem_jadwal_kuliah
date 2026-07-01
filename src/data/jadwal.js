@@ -1,0 +1,228 @@
+export const mataKuliah = [
+  {
+    id: '1',
+    kode: 'IF-401',
+    nama: 'Pemrograman Mobile',
+    sks: 3,
+    dosen: 'Dr. Ahmad Fauzi',
+  },
+  {
+    id: '2',
+    kode: 'IF-312',
+    nama: 'Basis Data Lanjut',
+    sks: 3,
+    dosen: 'Dr. Sari Dewi',
+  },
+  {
+    id: '3',
+    kode: 'IF-405',
+    nama: 'Kecerdasan Buatan',
+    sks: 3,
+    dosen: 'Dr. Rizal Hakim',
+  },
+  {
+    id: '4',
+    kode: 'IF-308',
+    nama: 'Jaringan Komputer',
+    sks: 2,
+    dosen: 'Dr. Putri Indah',
+  },
+  {
+    id: '5',
+    kode: 'IF-402',
+    nama: 'Rekayasa Perangkat Lunak',
+    sks: 3,
+    dosen: 'Dr. Hendra Putra',
+  },
+];
+
+export const pertemuan = [
+  {
+    id: 'p1',
+    matkul: 'Pemrograman Mobile',
+    pertemuanKe: 1,
+    topik: 'Pengenalan React Native',
+    tanggal: '4 Sep 2025',
+  },
+  {
+    id: 'p2',
+    matkul: 'Basis Data Lanjut',
+    pertemuanKe: 1,
+    topik: 'Review SQL Dasar',
+    tanggal: '5 Sep 2025',
+  },
+  {
+    id: 'p3',
+    matkul: 'Kecerdasan Buatan',
+    pertemuanKe: 1,
+    topik: 'Intro AI & Machine Learning',
+    tanggal: '6 Sep 2025',
+  },
+  {
+    id: 'p4',
+    matkul: 'Pemrograman Mobile',
+    pertemuanKe: 2,
+    topik: 'Komponen & Props',
+    tanggal: '11 Sep 2025',
+  },
+  {
+    id: 'p5',
+    matkul: 'Basis Data Lanjut',
+    pertemuanKe: 2,
+    topik: 'Normalisasi Database',
+    tanggal: '12 Sep 2025',
+  },
+  {
+    id: 'p6',
+    matkul: 'Kecerdasan Buatan',
+    pertemuanKe: 2,
+    topik: 'Supervised Learning',
+    tanggal: '13 Sep 2025',
+  },
+  {
+    id: 'p7',
+    matkul: 'Pemrograman Mobile',
+    pertemuanKe: 3,
+    topik: 'State & Lifecycle',
+    tanggal: '18 Sep 2025',
+  },
+  {
+    id: 'p8',
+    matkul: 'Jaringan Komputer',
+    pertemuanKe: 1,
+    topik: 'OSI Layer & TCP/IP',
+    tanggal: '19 Sep 2025',
+  },
+  {
+    id: 'p9',
+    matkul: 'Rekayasa Perangkat Lunak',
+    pertemuanKe: 1,
+    topik: 'Software Lifecycle Models',
+    tanggal: '20 Sep 2025',
+  },
+  {
+    id: 'p10',
+    matkul: 'Pemrograman Mobile',
+    pertemuanKe: 4,
+    topik: 'Navigasi & Routing',
+    tanggal: '25 Sep 2025',
+  },
+  {
+    id: 'p11',
+    matkul: 'Basis Data Lanjut',
+    pertemuanKe: 3,
+    topik: 'Stored Procedure & Trigger',
+    tanggal: '26 Sep 2025',
+  },
+  {
+    id: 'p12',
+    matkul: 'Kecerdasan Buatan',
+    pertemuanKe: 3,
+    topik: 'Unsupervised Learning',
+    tanggal: '27 Sep 2025',
+  },
+  {
+    id: 'p13',
+    matkul: 'Jaringan Komputer',
+    pertemuanKe: 2,
+    topik: 'Routing & Switching',
+    tanggal: '3 Oct 2025',
+  },
+  {
+    id: 'p14',
+    matkul: 'Rekayasa Perangkat Lunak',
+    pertemuanKe: 2,
+    topik: 'Requirements Engineering',
+    tanggal: '4 Oct 2025',
+  },
+  {
+    id: 'p15',
+    matkul: 'Pemrograman Mobile',
+    pertemuanKe: 5,
+    topik: 'API & Data Fetching',
+    tanggal: '9 Oct 2025',
+  },
+  {
+    id: 'p16',
+    matkul: 'Basis Data Lanjut',
+    pertemuanKe: 4,
+    topik: 'Transaction & Concurrency',
+    tanggal: '10 Oct 2025',
+  },
+  {
+    id: 'p17',
+    matkul: 'Kecerdasan Buatan',
+    pertemuanKe: 4,
+    topik: 'Neural Networks',
+    tanggal: '11 Oct 2025',
+  },
+  {
+    id: 'p18',
+    matkul: 'Jaringan Komputer',
+    pertemuanKe: 3,
+    topik: 'Network Security',
+    tanggal: '17 Oct 2025',
+  },
+  {
+    id: 'p19',
+    matkul: 'Rekayasa Perangkat Lunak',
+    pertemuanKe: 3,
+    topik: 'Software Design Patterns',
+    tanggal: '18 Oct 2025',
+  },
+  {
+    id: 'p20',
+    matkul: 'Pemrograman Mobile',
+    pertemuanKe: 6,
+    topik: 'State Management',
+    tanggal: '23 Oct 2025',
+  },
+];
+
+export const jadwalHarian = [
+  {
+    hari: 'Senin',
+    data: [
+      {
+        matkul: 'Pemrograman Mobile',
+        ruang: 'Ruang A201',
+        mulai: '08.00',
+        selesai: '10.30',
+      },
+      {
+        matkul: 'Kecerdasan Buatan',
+        ruang: 'Ruang B102',
+        mulai: '13.00',
+        selesai: '15.30',
+      },
+    ],
+  },
+  {
+    hari: 'Selasa',
+    data: [
+      {
+        matkul: 'Basis Data Lanjut',
+        ruang: 'Ruang C301',
+        mulai: '09.00',
+        selesai: '11.30',
+      },
+      {
+        matkul: 'Jaringan Komputer',
+        ruang: 'Lab Jaringan',
+        mulai: '13.00',
+        selesai: '14.40',
+      },
+    ],
+  },
+  {
+    hari: 'Rabu',
+    data: [
+      {
+        matkul: 'Rekayasa Perangkat Lunak',
+        ruang: 'Ruang A301',
+        mulai: '10.00',
+        selesai: '12.30',
+      },
+    ],
+  },
+];
